@@ -1,0 +1,25 @@
+{
+  "name": "osv-slack-integration",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "slack-test": "node test/slackTest.js"
+  },
+  "dependencies": {
+    "@slack/web-api": "^7.9.3",
+    "axios": "^1.7.2",
+    "dotenv": "^16.4.5",
+    "minimist":"^0.0.8",
+    "lodash":"4.17.21",
+    "moment":"0.0.1"
+  
+  
+  
+
+
+    
+    
+  }
+}
